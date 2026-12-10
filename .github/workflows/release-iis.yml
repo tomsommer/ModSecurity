@@ -10,6 +10,7 @@ on:
   push:
     # release tags only; test or pre-release tags (v2.X.Y-suffix) do not match
     tags: ['v2.[0-9]+.[0-9]+']
+    branches: [test/iis-release-msi]
   workflow_dispatch:
 
 permissions:
